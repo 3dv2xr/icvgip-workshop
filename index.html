@@ -24,7 +24,7 @@
       </small>
      </div>
     </a>
-    <button aria-label="Open navigation" class="menu-button" onclick="toggleMenu()">
+    <button aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation" class="menu-button" onclick="toggleMenu()">
      ☰
     </button>
     <ul class="nav-links" id="navLinks">
@@ -96,7 +96,7 @@
    </div>
   </header>
   <section class="section">
-   <div class="container about-grid">
+   <div class="container about-grid" style="font-size: 1.0625rem;">
     <div>
      <div class="section-title">
       <span class="section-label">
@@ -116,7 +116,6 @@
         Despite rapid progress in 3D vision and XR, research across these areas remains largely fragmented. Advances in reconstruction, generation, scene understanding, rendering, and interaction are often developed
 and evaluated independently, even though practical XR systems must integrate them into a unified perception, reasoning and interaction loop.
 </p>
-     </p>
      <p>
       This workshop brings together researchers from computer vision, graphics, machine learning, robotics and XR to discuss technologies enabling the next generation of intelligent spatial computing systems. It will highlight open challenges, emerging research directions, and opportunities for translating advances in 3D vision into deployable real-world spatial computing applications.
      </p>
@@ -154,11 +153,14 @@ and evaluated independently, even though practical XR systems must integrate the
        Format
       </small>
       <strong>
-       Invited Talks &middot; Presentations &middot; Industry Demos &middot; Panel Discussion
+       Invited Talks &middot; Presentations &middot; Panel Discussion
       </strong>
      </div>
     </div>
    </div>
+  <figure class="container" style="margin-top: 40px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden;">
+   <img src="assets/images/home_image/xr-scene-wide.png" alt="XR headset user interacting with a digitally mapped industrial scene, with depth sensing, voice, gesture, and semantic scene inputs" width="2218" height="887" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 12px;">
+  </figure>
   </section>
   <footer>
    <div class="container footer-content">
