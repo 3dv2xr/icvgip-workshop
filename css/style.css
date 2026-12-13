@@ -17,7 +17,7 @@ a { color: inherit; text-decoration: none; }
 
 /* Navigation */
 .navbar { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--border); }
-.nav-container { min-height: 76px; display: flex; align-items: center; justify-content: space-between; }
+.nav-container { position: relative; min-height: 76px; display: flex; align-items: center; justify-content: space-between; }
 .logo { display: flex; align-items: center; gap: 12px; color: var(--navy); }
 .logo-icon { width: 143px; height: 43px; border-radius: 10px; display: grid; place-items: center; color: white; font-weight: 800; background: linear-gradient(135deg,var(--blue),var(--purple)); }
 .logo strong, .logo small { display: block; }
@@ -154,10 +154,10 @@ footer strong { color: white; }
 .footer-links { display: flex; gap: 20px; }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
     .about-grid, .venue-grid, .contact-grid { grid-template-columns: 1fr; }
     .card-grid { grid-template-columns: repeat(2,1fr); }
-    .nav-links { display: none; position: absolute; top: 76px; left: 0; width: 100%; background: white; flex-direction: column; padding: 25px; }
+    .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; flex-direction: column; padding: 25px; }
     .nav-links.open { display: flex; }
     .menu-button { display: block; }
 }
@@ -222,3 +222,22 @@ footer strong { color: white; }
 .paper-details .paper-presenter { color: #b42318; font-weight: 700; }
 
 .eoi-button:disabled { background: #e0e7f0; color: #536175; border: 0; font-family: inherit; cursor: not-allowed; box-shadow: none; transform: none; }
+
+/* Sponsoring body */
+.sponsor-card { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 48px; align-items: center; }
+.sponsor-logo { padding: 20px; background: white; border: 1px solid var(--border); border-radius: 12px; }
+.sponsor-logo img { display: block; width: 100%; height: auto; }
+.sponsor-card h2 { color: var(--navy); font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 6px 0; }
+.sponsor-card .affiliation { margin-bottom: 16px; }
+.sponsor-card p { margin-bottom: 16px; }
+.footer-sponsor { margin-top: 12px; font-size: .85rem; }
+@media (max-width: 700px) {
+    .sponsor-card { grid-template-columns: 1fr; gap: 24px; }
+    .sponsor-logo { max-width: 320px; }
+}
+
+/* Panel discussion */
+.panel-grid .card-content { padding: 24px; }
+.panel-role { color: var(--muted); font-size: .85rem; margin: 10px 0 6px; }
+.panel-bio { font-size: .95rem; margin: 18px 0; text-align: left; }
+.panel-link { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
