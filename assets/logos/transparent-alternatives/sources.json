@@ -1,0 +1,107 @@
+{
+  "dolby-black.svg": {
+    "source": "https://www.dolby.com/globalassets/logo/dolby_logo_black.svg",
+    "error": "not well-formed (invalid token): line 166, column 3046"
+  },
+  "botlab-official.svg": {
+    "source": "https://www.botlabdynamics.com/img/BotLab_Logo.svg",
+    "type": "SVG",
+    "fills": []
+  },
+  "botlab-footer.svg": {
+    "source": "https://cdn-test.botlabdynamics.show/images/684af209-90f4-4217-9fec-91f8262fa407.svg",
+    "type": "SVG",
+    "fills": []
+  },
+  "shiv-nadar-university.svg": {
+    "source": "https://snu.edu.in/site/templates/images/logo.svg",
+    "type": "SVG",
+    "fills": [
+      "#006DB4",
+      "#58595B",
+      "none"
+    ]
+  },
+  "iit-palakkad.svg": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/IIT_Palakkad_Logo.svg",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "ihub-drishti.png": {
+    "source": "https://ar-vr.ihub-drishti.ai/newlogo.png",
+    "type": "PNG",
+    "mode": "RGBA",
+    "size": [
+      2000,
+      1414
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "iit-bombay.png": {
+    "source": "https://www.iitb.ac.in/sites/default/files/2025-05/IIT%20Bombay_Logo_PNG.png",
+    "type": "PNG",
+    "mode": "RGBA",
+    "size": [
+      475,
+      463
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "iit-palakkad-only_logo_colour_rgb.png": {
+    "source": "https://tinyurl.com/IITPkd-Logo-2019",
+    "archive_path": "Logo for Digital-Web/IITPkd_Only_Logo_colour_RGB.png",
+    "mode": "RGBA",
+    "size": [
+      1119,
+      1098
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "iit-palakkad-full_lockup_colour_rgb.png": {
+    "source": "https://tinyurl.com/IITPkd-Logo-2019",
+    "archive_path": "Logo for Digital-Web/IITPkd_Full_Lockup_colour_RGB.png",
+    "mode": "RGBA",
+    "size": [
+      1119,
+      1098
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "iit-palakkad-master_lockup_colour_rgb.png": {
+    "source": "https://tinyurl.com/IITPkd-Logo-2019",
+    "archive_path": "Logo for Digital-Web/IITPkd_Master_Lockup_colour_RGB.png",
+    "mode": "RGBA",
+    "size": [
+      1233,
+      1098
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "iit-palakkad-full_signature_colour_rgb.png": {
+    "source": "https://tinyurl.com/IITPkd-Logo-2019",
+    "archive_path": "Logo for Digital-Web/IITPkd_Full_Signature_colour_RGB.png",
+    "mode": "RGBA",
+    "size": [
+      3311,
+      1118
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  }
+}
